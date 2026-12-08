@@ -1,0 +1,9 @@
+data/
+qa/
+__pycache__/
+tools/node_modules/
+tools/cloudflared.exe
+tools/*known_hosts
+tools/tunnel_ed25519*
+*.sqlite*
+*.log
